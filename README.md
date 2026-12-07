@@ -6,11 +6,10 @@ This repository contains the C++ source-code examples from the DSA assignment.
 
 | File | Description |
 |---|---|
-| `01_pointer_statistics.cpp` | Reads five numbers using a pointer and calculates their sum, average, maximum and minimum. |
-| `02_student_marks_average.cpp` | Uses an array and pointer to calculate total and average student marks. |
-| `03_business_sales.cpp` | Uses an array and pointer to calculate total and average daily sales in RWF. |
-| `04_vector_example.cpp` | Demonstrates creating a vector, adding an element with `push_back()`, and displaying its values. |
-| `05_student_marks_management.cpp` | Complete practical project using an array and pointer to record and analyze five students' marks. |
+| `1_pointer_statistics.cpp` | Reads five numbers using a pointer and calculates their sum, average, maximum and minimum. |
+| `2.1student_marks_average.cpp` | Uses an array and pointer to calculate total and average student marks. |
+| `2.2_business_sales.cpp` | Uses an array and pointer to calculate total and average daily sales in RWF. 
+| `4_student_marks_management.cpp` | Complete practical project using an array and pointer to record and analyze five students' marks. |
 
 ## Requirements
 
